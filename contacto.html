@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SD GALLERY</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Kalam|Playfair+Display:400,700" rel="stylesheet">
+
+    <link rel="stylesheet" href="estil.css">
+
+    <link rel="shortcut icon" href="imagenes/favicon.ico">
+
+    <style>
+
+        .contact-wrapper{
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .contact-card{
+            background: #ffffff;
+            border-radius: 14px;
+            box-shadow: 0 10px 32px rgba(0,0,0,0.12);
+            padding: 30px;
+            border-left: 6px solid var(--accent);
+        }
+
+        .contact-tabs{
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-bottom: 26px;
+        }
+
+        .contact-tabs button{
+            background: #fff;
+            border: 2px solid var(--accent);
+            border-radius: 10px;
+            padding: 10px 16px;
+            cursor: pointer;
+            transition: all .18s ease;
+        }
+
+        .contact-tabs button img{
+            width: 28px;
+            opacity: .7;
+            transition: .2s ease;
+        }
+
+        .contact-tabs button:hover img{
+            opacity: 1;
+            transform: scale(1.15);
+        }
+
+        .contact-tabs .active{
+            background: var(--accent);
+        }
+
+        .contact-tabs .active img{
+            filter: brightness(0) invert(1);
+            opacity: 1;
+        }
+
+        .form-section{
+            display: none;
+            animation: fade .25s ease;
+        }
+
+        .form-section.active{
+            display: block;
+        }
+
+        @keyframes fade{
+            from{opacity:0; transform: translateY(8px);}
+            to{opacity:1;}
+        }
+
+        .form-group{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 18px;
+        }
+
+        .form-group input,
+        .form-group select,
+        textarea{
+            padding: 12px;
+            font-size: 15px;
+            border: 2px solid var(--accent-soft);
+            border-radius: 8px;
+            font-family: "Kalam";
+            transition: .18s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        textarea:focus{
+            border-color: var(--accent);
+            outline: none;
+            box-shadow: 0 0 6px rgba(227,58,46,0.35);
+        }
+
+        .submit-btn{
+            display: block;
+            width: 100%;
+            background: var(--accent);
+            color: white;
+            font-weight: 700;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: .18s ease;
+        }
+
+        .submit-btn:hover{
+            background: var(--accent-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div id="wrapper">
+
+    <header class="top">
+        <div class="top-inner">
+            <div>
+                <h1 class="brand-title">Anima <span>SD</span></h1>
+                <p class="brand-sub">Inspiración visual y animación</p>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="explorar.html">Explorar</a></li>
+                    <li><a href="aprende.html">Aprende</a></li>
+                    <li><a href="noticias.html">Breaking News</a></li>
+                    <li><a href="contacto.html">CONTACTANOS</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div id="nav2">
+        <h3>Sígueme en redes</h3>
+        <a href="https://x.com/" target="_blank"><img class="redes" src="imagenes/twitter.png"></a>
+        <a href="https://youtube.com/" target="_blank"><img class="redes" src="imagenes/youtube.png"></a>
+        <a href="https://instagram.com/" target="_blank"><img class="redes" src="imagenes/instagram.png"></a>
+        <a href="https://tiktok.com/" target="_blank"><img class="redes" src="imagenes/tiktok.png"></a>
+    </div>
+
+    <main>
+        <div class="contact-wrapper">
+            
+            <div class="contact-card">
+
+                <div class="contact-tabs">
+                    <button class="active" data-target="perfil">
+                        <img src="imagenes2/perfil.png">
+                    </button>
+
+                    <button data-target="mensaje">
+                        <img src="imagenes2/mensaje.png">
+                    </button>
+
+                    <button data-target="registro">
+                        <img src="imagenes2/ajustes.png">
+                    </button>
+
+                    <button data-target="encuesta">
+                        <img src="imagenes2/megusta.png">
+                    </button>
+                </div>
+
+                <div class="form-section active" id="perfil">
+                    <h2 class="section-title">Acceder</h2>
+
+                    <div class="form-group">
+                        <input type="text" placeholder="Usuario">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="password" placeholder="Contraseña">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" placeholder="Email">
+                    </div>
+
+                    <button class="submit-btn">Entrar</button>
+                </div>
+
+                <div class="form-section" id="mensaje">
+                    <h2 class="section-title">Enviar mensaje</h2>
+
+                    <div class="form-group">
+                        <input type="text" placeholder="Nombre">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" placeholder="Correo">
+                    </div>
+
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Escribe tu mensaje"></textarea>
+                    </div>
+
+                    <button class="submit-btn">Enviar</button>
+                </div>
+
+                <div class="form-section" id="registro">
+                    <h2 class="section-title">Registrarse</h2>
+
+                    <div class="form-group">
+                        <input type="text" placeholder="Nuevo usuario">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" placeholder="Correo">
+                    </div>
+
+                    <div class="form-group">
+                        <input type="password" placeholder="Contraseña">
+                    </div>
+
+                    <button class="submit-btn">Registrarme</button>
+                </div>
+
+                <div class="form-section" id="encuesta">
+                    <h2 class="section-title">Encuesta</h2>
+
+                    <label><input type="checkbox"> Participo en la encuesta</label>
+
+                    <div class="form-group">
+                        <select>
+                            <option>Elige un sexo</option>
+                            <option>Femenino</option>
+                            <option>Masculino</option>
+                            <option>Flamingo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <select>
+                            <option>Elige una ciudad</option>
+                            <option>Monterrey</option>
+                            <option>Wano</option>
+                            <option>Sabaody</option>
+                            <option>Dressrosa</option>
+                            <option>Otra</option>
+                        </select>
+                    </div>
+
+                    <button class="submit-btn">Enviar</button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>Página realizada por Santiago Elihí Díaz Monsiváis</p>
+    </footer>
+
+</div>
+
+<script>
+    const tabs = document.querySelectorAll(".contact-tabs button");
+    const sections = document.querySelectorAll(".form-section");
+
+    tabs.forEach(btn => {
+        btn.addEventListener("click", () => {
+
+            tabs.forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+
+            sections.forEach(sec => sec.classList.remove("active"));
+            document.getElementById(btn.dataset.target).classList.add("active");
+        });
+    });
+</script>
+
+</body>
+</html>

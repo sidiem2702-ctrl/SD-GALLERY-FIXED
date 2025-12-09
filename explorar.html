@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>SD GALLERY — Explorar</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Kalam&display=swap" rel="stylesheet">
+
+    
+    <link href="estil.css" rel="stylesheet">
+
+    <link href="imagenes/favicon.ico" rel="shortcut icon">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"></script>
+    <script src="js/jquery.flexslider.js"></script>
+
+   <script>
+$(window).load(function() {
+    $('.flexslider').flexslider({
+        animation: "slide",
+        controlNav: false,   
+        directionNav: true,  
+        prevText: "❮",        
+        nextText: "❯",
+        slideshowSpeed: 4000,
+        animationSpeed: 600
+    });
+});
+</script>
+</head>
+
+<body>
+
+    
+    <header class="top">
+        <div class="top-inner">
+            <div>
+                <h1 class="brand-title">Anima <span>SD</span></h1>
+                <p class="brand-sub">Inspiración visual y animación</p>
+            </div>
+
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="explorar.html">EXPLORAR</a></li>
+                    <li><a href="aprende.html">Aprende</a></li>
+                    <li><a href="noticias.html">Breaking News</a></li>
+                    <li><a href="contacto.html">Contáctanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+   
+    <div class="main-grid">
+
+        
+        <div class="col">
+
+            
+           <div class="card" style="padding:0; border-left:none;">
+                <div class="flexslider">
+                    <ul class="slides">
+
+                        <li>
+                            <a href="https://youtu.be/2LizJ_WM3bE?si=QAYycz1R96gOiGI4" target="_blank">
+                                <img src="imagenes2/principios.jpg" alt="Principios de la animación">
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://youtube.com/shorts/TGDaeNoJyuc?si=6oFJWXK51GyLMq-s" target="_blank">
+                                <img src="imagenes2/rotoscopia.jpeg" alt="Rotoscopia">
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://youtu.be/J9R7hBRzyYI?si=rUUJzuvJNPE1JlXg" target="_blank">
+                                <img src="imagenes2/tecnicas.jpg" alt="Técnicas de animación">
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://youtu.be/r4Y1ek6eHrc?si=gxw8zYeDHaOMLCV9" target="_blank">
+                                <img src="imagenes2/top.jpeg" alt="Top animación">
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://youtu.be/ynyCzApiV9M?si=vhaiBPMdIpzRBz2n" target="_blank">
+                                <img src="imagenes2/trendnews.jpg" alt="Noticias">
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+            <article class="card feature">
+                <h2 class="section-title">Explora nuestra selección destacada</h2>
+                <p>
+                    Cada imagen te llevará al contenido correspondiente. Aquí encontrarás
+                    principios de animación, técnicas, rotoscopia, análisis, noticias,
+                    y contenido popular del mundo de la animación digital.
+                </p>
+            </article>
+
+        </div>
+
+        <aside class="col">
+
+            <div id="nav2">
+                <h3>Sígueme en redes</h3>
+
+                <a href="https://x.com/SiDiEm44435" target="_blank">
+                    <img class="redes" src="imagenes/twitter.png" alt="Twitter">
+                </a>
+
+                <a href="https://youtube.com/@santadishdiazmonsivais" target="_blank">
+                    <img class="redes" src="imagenes/youtube.png" alt="YouTube">
+                </a>
+
+                <a href="https://www.instagram.com/si.di.em555" target="_blank">
+                    <img class="redes" src="imagenes/instagram.png" alt="Instagram">
+                </a>
+
+                <a href="https://www.tiktok.com/@sa.motion09" target="_blank">
+                    <img class="redes" src="imagenes/tiktok.png" alt="TikTok">
+                </a>
+            </div>
+
+        </aside>
+
+    </div>
+
+
+    <footer class="site-footer">
+        <p>Página realizada por Santiago Elihí Díaz Monsiváis</p>
+    </footer>
+
+</body>
+</html>
